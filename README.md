@@ -1,4 +1,4 @@
-# Freelance Offer (DRAFT — local only, not published yet)
+# Freelance Offer
 
 Services, each with a clear deliverable, deadline, and price:
 
